@@ -8,4 +8,4 @@ Software developer and engineering team lead with **40+ years of experience** de
 
 I started out writing **Fortran** and **Lisp**, then moved on to **BASIC**. I’ve worked with **C# and .NET** since .NET 1.0. I’ve spent most of my career designing enterprise systems and leading engineering teams in **geographic information systems (GIS)** and **intelligent transportation systems (ITS)**.
 
-*😉 Yes, my profile picture dates back to the ZX Spectrum era.*
+😉 *Yes, my profile picture dates back to the ZX Spectrum era.*
