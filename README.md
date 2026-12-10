@@ -6,6 +6,6 @@
 ### Background
 Software developer and engineering team lead with **40+ years of experience** designing and building production software.
 
-I started out writing **Fortran** and **Lisp**, moved through **BASIC**, and have been working with **C# and .NET since version 1.0**. Most of my career has been dedicated to architecting enterprise systems and leading engineering teams across the **GIS (Geographic Information Systems)** and **ITS (Intelligent Transport Systems)** domains, focusing on spatial databases, SaaS platforms, scalability, and other enterprise-level system capabilities.
+I started out writing **Fortran** and **Lisp**, then moved on to **BASIC**. I’ve worked with **C# and .NET** since .NET 1.0. I’ve spent most of my career designing enterprise systems and leading engineering teams in **geographic information systems (GIS)** and **intelligent transportation systems (ITS)**.
 
 *😉 Yes, my profile picture dates back to the ZX Spectrum era.*
